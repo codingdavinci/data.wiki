@@ -11,4 +11,6 @@ The projects is
 [Wikidata](https://www.wikidata.org) ist eine freie, mehrsprachige und kollaborative Wissensdatenbank und ein Schwesterprojekt von [Wikipedia](https://de.wikipedia.org). 
 Wikidata bietet strukturierte Daten über die Welt und kann von jeden bearbeitet werden.
 Mit [OpenRefine](https://openrefine.org/) lassen sich Daten aus Wikidata (einschließlich [Wikibase](https://wikiba.se/)-Instanzen und [Wikimedia Commons](https://commons.wikimedia.org)) importieren und exportieren.
+
+[Wikidata](https://www.wikidata.org) is a free, multilingual and collaborative knowledge database as well as sister project of [Wikipedia](https://de.wikipedia.org). Wikidata provides structured data about the world and can be edited by everyone. [OpenRefine](https://openrefine.org/) allows data to be imported to and exported from Wikidata and [Wikimedia Commons](https://commons.wikimedia.org) ([Wikibase](https://wikiba.se/)-instances).
 * [OpenRefine & CdV workflow](https://github.com/codingdavinci/data/wiki/OpenRefine-&-CdV-workflow)
