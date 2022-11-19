@@ -2,6 +2,7 @@ Welcome to the CdV goes Wikidata project page.
 
 ## Project description
 A project to model the events, datasets, projects and awards of the cultural hackathon Coding da Vinci, initiated by members of the regional team of CdV Baden-Württemberg 2022 (Anna Gnyp / Landesmuseum Württemberg, Sonja Thiel / Badisches Landesmuseum, Maximilian Westphal / MFG Baden-Württemberg) in collaboration with Ilias Kyriazis (UCLAB / FH Potsdam) and Nils Casties (TIB Hannover).
+
 The projects is
 * documented as [Wikidata:WikiProject Coding da Vinci](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci) and
 * modeled as [Wikidata item](https://www.wikidata.org/wiki/Q113072559)
