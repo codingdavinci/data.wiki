@@ -8,7 +8,8 @@ The projects is
 * modeled as [Wikidata item](https://www.wikidata.org/wiki/Q113072559)
 
 ###### Notes
-[Wikidata](https://www.wikidata.org) is a free, multilingual and collaborative knowledge database as well as sister project of [Wikipedia](https://de.wikipedia.org). Wikidata provides structured data about the world and can be edited by everyone. [OpenRefine](https://openrefine.org/) allows data to be imported to and exported from Wikidata and [Wikimedia Commons](https://commons.wikimedia.org) ([Wikibase](https://wikiba.se/)-instances).
+[Wikidata](https://www.wikidata.org) is a free, multilingual and collaborative knowledge database as well as sister project of [Wikipedia](https://de.wikipedia.org). Wikidata provides structured data about the world and can be edited by everyone.
 
 ## Workshop 25.11.2022
+[OpenRefine](https://openrefine.org/) allows data to be imported to and exported from Wikidata as well as [Wikimedia Commons](https://commons.wikimedia.org) (both [Wikibase](https://wikiba.se/)-instances).
 * [OpenRefine workflow](./OpenRefine-Workflow-(Workshop-25.11.2022))
