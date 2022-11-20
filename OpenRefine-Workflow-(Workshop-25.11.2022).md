@@ -1,7 +1,9 @@
 The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only part of</u>** all necessary steps for uploading data to Wikidata via OpenRefine.
-- Import data
+- Import data in OpenRefine
+- Prepare data for reconciliation and uploading
+-- Splitting a column into several columns
 
-### Import data
+### Import data in OpenRefine
 The first step in our workflow is the import of the file (project), with contains the data to be uploaded to Wikidata: `datensetsNiedersachsen_Uebung.openrefine.tar.gz`
 
 <img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
@@ -18,12 +20,14 @@ As you examine your data, you will notice that some columns include linked value
 
 A short introduction to **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
 
-
+### Prepare data for reconciliation and uploading
+Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes the editing of columns, as we will see in the following exercise.
+#### Splitting a column into several columns
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
 
-### Transform data
+
 ### Reconcile data
 ### Create Wikidata schema
 ### Check schema errors & warnings
