@@ -5,6 +5,7 @@ The following steps are the ones presented and worked with during the workshop o
   - Trim leading whitespaces
 - Reconcile data
   - Adding Wikidata reconciliation services
+  - Matching cell values to reconciliation results
 
 ---
 
@@ -69,7 +70,14 @@ As a rule of thumb it is suggested that you always select the option `Reconcile 
 
 <img width="900" alt="reconciliationWindow" src="https://user-images.githubusercontent.com/2911489/202919287-5ba7d656-f826-4d77-9289-8933f4018ec9.png">
 
-By clicking on `Start reconciling...` you will trigger the reconciliation process. 
+By clicking on `Start reconciling...` you will trigger the reconciliation process.
+
+#### Matching cell values to reconciliation results
+
+After the reconciliation against Wikidata has been completed, each cell receives a list of possible matches, as the following example shows:
+
+<img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
+
 
 
 ### Create Wikidata schema
