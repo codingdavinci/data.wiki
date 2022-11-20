@@ -6,6 +6,8 @@ The following steps are the ones presented and worked with during the workshop o
 - Reconcile data
   - Adding Wikidata reconciliation services
   - Matching cell values to reconciliation results
+  - Mapping table for the `Objekttypen` columns
+  - Mapping table for the `Lizenz der Metadaten` column
 
 ---
 
@@ -78,7 +80,10 @@ After the Wikiata reconciliation has been completed, each cell should get a list
 
 <img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
 
-According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the tables below and determine which value should be chosen among the reconciliation results. **It must be noted** that it is possible that the desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to provide the desired Wikidata item ourselves. If Wikidata doesn't have a matching item for the cell value at all (this is not the case in this project), one can create a new one by clicking on `Create new item`. If the desired item is found indeed in the results list (e.g. `Abbild` in the example above), we can click on the `double tick symbol` in front of the item, in order to match it to this and all identical cells.
+According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the **mapping tables** below and determine which value should be chosen among the reconciliation results. <u>It must be noted</u> that it is possible that the desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to provide the desired Wikidata item ourselves. If Wikidata doesn't have a matching item for the cell value at all (this is not the case in this project), one can create a new one by clicking on `Create new item`. If the desired item is found indeed in the results list (e.g. `Abbild` in the example above), we can click on the `double tick symbol` in front of the item, in order to match it to this and all identical cells.
+
+#### Mapping table for the `Objekttypen` columns
+#### Mapping table for the `Lizenz der Metadaten` column
 
 
 ### Create Wikidata schema
