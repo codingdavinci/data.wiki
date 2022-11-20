@@ -37,7 +37,7 @@ This is where the function of splitting a column into several columns comes in h
 
 > caption
 
-In the opened-up dialog box you get the possibility to define the separator (in this case, `,`) and to remove the original column after splitting or not. It is suggested you uncheck the box, so that you can have a better overview of the splitting process:
+In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove the original column after splitting or not. It is suggested you uncheck the box at `Remove this column`, so that you can have at the end a better overview of the splitting process:
 
 ![splitColumns_dialogBox](https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png)
 
