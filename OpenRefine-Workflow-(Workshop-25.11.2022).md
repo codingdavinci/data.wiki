@@ -8,6 +8,10 @@ The first step in our workflow is the import of the file (project), with contain
 
 <span class="caption">caption</span>
 
+After importing your data your screen should look like the following one:
+![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
+
+
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
 
