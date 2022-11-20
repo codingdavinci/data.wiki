@@ -6,12 +6,17 @@ The first step in our workflow is the import of the file (project), with contain
 
 <img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
 
-<span class="caption">caption</span>
+> caption
 
 After importing your data your screen should look like the following one:
+
 ![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
 
-<span class="caption">caption (open the image in a separate tab to see it larger</span>
+>caption (open the image in a separate tab to see it larger)
+
+As you examine your data, you will notice that some columns include linked values (in blue) and some columns only plain text. The linked values are actually reconciled values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our dataset to Wikidata. Reconciliation will be discussed in more detail later.
+
+
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
