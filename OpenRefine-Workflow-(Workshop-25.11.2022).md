@@ -4,6 +4,7 @@ The following steps are the ones presented and worked with during the workshop o
   - Splitting a column into several columns
   - Trim leading whitespaces
 - Reconcile data
+  - Adding Wikidata reconciliation services
 
 ---
 
@@ -51,6 +52,15 @@ After having cleaned out data it is now time to match them to existing Wikidata 
 For each of the three columns we will have to select the `Reconcile` option:
  
 <img width="309" alt="startReconciling" src="https://user-images.githubusercontent.com/2911489/202917903-08a86042-dc5c-4949-bd6b-7c85aaf0a517.png">
+
+#### Adding Wikidata reconciliation services
+<u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). Although this could be enough for our purposes, we will also install the German **Wikidata reconciliation service**. The difference between them lies only in the language in which we receive the reconciliation results.
+
+After having clicked on `Start reconciling...` we get the following dialog box:
+
+<img width="901" alt="reconcileDialogBox" src="https://user-images.githubusercontent.com/2911489/202918407-79645ff3-8d4e-4fb1-adf7-c5b1f7bb95ca.png">
+
+In order to import the German Wikidata reconciliation service, we will have to click on `Add standard service...`
 
 
 ### Configure OpenRefine
