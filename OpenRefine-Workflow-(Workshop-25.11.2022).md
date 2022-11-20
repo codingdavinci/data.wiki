@@ -64,8 +64,11 @@ In order to import the German Wikidata reconciliation service, we will have to c
 
 <img width="210" alt="reconciliationServices" src="https://user-images.githubusercontent.com/2911489/202918796-37085876-32f3-4ee7-bab1-56a35452d9db.png">
 
-Now we are ready to proceed with the main reconciliazion function, which is identical for all columns.
-As a rule of thumb it is suggested that you always
+Now we are ready to proceed with the main reconciliation function, which is identical for all columns.
+As a rule of thumb it is suggested that you always select the option `Reconcile against no particular type` and uncheck the box at `Auto-match candidates with high confidence` in the reconciliation window. You can also ignore the content in the grey area, as it may be different depending on the column you are reconciling:
+
+<img width="900" alt="reconciliationWindow" src="https://user-images.githubusercontent.com/2911489/202919287-5ba7d656-f826-4d77-9289-8933f4018ec9.png">
+
 
 ### Create Wikidata schema
 ### Check schema errors & warnings
