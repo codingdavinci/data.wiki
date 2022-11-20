@@ -3,6 +3,8 @@ The following steps are the ones presented and worked with during the workshop o
 - Prepare data for reconciliation and uploading
   - Splitting a column into several columns
 
+---
+
 ### Import data in OpenRefine
 The first step in our workflow is the import of the file (project), with contains the data to be uploaded to Wikidata: `datensetsNiedersachsen_Uebung.openrefine.tar.gz`
 
