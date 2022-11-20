@@ -1,7 +1,7 @@
 The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only part of</u>** all necessary steps for uploading data to Wikidata via OpenRefine.
 - Import data in OpenRefine
 - Prepare data for reconciliation and uploading
--- Splitting a column into several columns
+  - Splitting a column into several columns
 
 ### Import data in OpenRefine
 The first step in our workflow is the import of the file (project), with contains the data to be uploaded to Wikidata: `datensetsNiedersachsen_Uebung.openrefine.tar.gz`
