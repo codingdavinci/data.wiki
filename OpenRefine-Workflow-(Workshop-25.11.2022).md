@@ -11,6 +11,7 @@ The first step in our workflow is the import of the file (project), with contain
 After importing your data your screen should look like the following one:
 ![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
 
+<span class="caption">caption (open the image in a separate tab to see it larger</span>
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
