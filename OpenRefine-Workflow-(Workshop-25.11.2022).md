@@ -21,24 +21,20 @@ In order to have a better overview of your data, it is also suggested that you s
 
 As you examine now your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually <u>reconciled</u> values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our datasets to Wikidata.
 
-A short hint on **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
+A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.
 
 ### Prepare data for reconciliation and uploading
-Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes the editing of columns, as we will see in the following exercise.
+Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
 #### Splitting a column into several columns
-For this part we will work with the column `Objekttypen`. This column includes the types of objects that a CdV dataset may have: text, image, audio recording, video recording, software, or model. As this is information that we would like to have in the dataset descriptions on Wikidata, we will first need to reconcile it. However, some datasets include more than one object types, e.g. the dataset of the Herzog Anton Ulrich-Museum (row 11), which has objects of type `Bild` and `Video`. In order to reconcile both values, we will first need to get them in separate columns.
+For this part we will work with the column `Objekttypen`. This column includes the types of objects that a CdV dataset may have: text, image, audio recording, video recording, software, or model. As this is a piece of information that we would like to upload to Wikidata, we will first need to reconcile it. However, some datasets (rows) include more than one object types, e.g. the dataset of the Herzog Anton Ulrich-Museum (row 11), which has objects of type `Bild` and `Video`. In order to reconcile both values, we will first need to get them in separate columns.
 
 This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Objekttypen`:
 
 <img width="416" alt="splittingColumns" src="https://user-images.githubusercontent.com/2911489/202912568-6368a1f7-af16-4a62-803f-661bb402e66a.png">
 
-> caption
-
 In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove the original column after splitting or not. It is suggested you uncheck the box at `Remove this column`, so that you can have at the end a better overview of the splitting process:
 
-![splitColumns_dialogBox](https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png)
-
-> caption
+<img width="505" alt="splitColumns_dialogBox" src="https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png">
 
 #### Trim leading whitespaces
 If you check the newly created column `Objekttypen 2`, you will notice that the filled out cells (rows 11, 27, 37, etc.) have a whitespace before their values, and in order to reconcile these values, you will need first to trim these whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
