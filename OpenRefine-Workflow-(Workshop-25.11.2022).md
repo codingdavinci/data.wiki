@@ -16,6 +16,11 @@ After importing your data your screen should look like the following one:
 
 >caption (open the image in a separate tab to see it larger)
 
+In order to have a better overview of your data, it is suggested that you switch your view to seeing all datasets in your screen. In order to do this, just click on "show `50` rows", as the example below shows:
+<img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
+
+> caption
+
 As you examine your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually reconciled values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our dataset to Wikidata.
 
 A short introduction to **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
