@@ -74,11 +74,11 @@ By clicking on `Start reconciling...` you will trigger the reconciliation proces
 
 #### Matching cell values to reconciliation results
 
-After the reconciliation against Wikidata has been completed, each cell receives a list of possible matches, as the following example shows:
+After the Wikiata reconciliation has been completed, each cell should get a list of possible matches, as indicated by the following example:
 
 <img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
 
-According to the data model that was created as part of the CdV goes Wikidata project, there are specific Wikidata items to which the cell values should be matched with. These items are listed in the tables below and determine which values should be chosen among the reconciliation results. It can be possible that the desired value is not listed in the results listed within a cell. In that case we can select the `Search for match` option, in order to provide the desired Wikidata item.
+According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the tables below and determine which value should be chosen among the reconciliation results within each cell. **It must be noted** that it is possible that the Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to provide the desired Wikidata item ourselves.
 
 
 
