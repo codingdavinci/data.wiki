@@ -14,7 +14,9 @@ After importing your data your screen should look like the following one:
 
 >caption (open the image in a separate tab to see it larger)
 
-As you examine your data, you will notice that some columns include linked values (in blue) and some columns only plain text. The linked values are actually reconciled values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our dataset to Wikidata. Reconciliation will be discussed in more detail later.
+As you examine your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually reconciled values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our dataset to Wikidata.
+
+A short introduction to **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
 
 
 
