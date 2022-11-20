@@ -2,8 +2,10 @@ The following steps are the ones presented and worked with during the workshop o
 - Import data
 
 ### Import data
-<img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png" caption="caption">
-
+<figure>
+<img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
+<figcaption align = "center">caption</figcaption>
+</figure>
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
