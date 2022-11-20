@@ -78,6 +78,8 @@ After the reconciliation against Wikidata has been completed, each cell receives
 
 <img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
 
+According to the data model that was created as part of the CdV goes Wikidata project, there are specific Wikidata items to which the cell values should be matched with. These items are listed in the tables below and determine which values should be chosen among the reconciliation results. It can be possible that the desired value is not listed in the results listed within a cell. In that case we can select the `Search for match` option, in order to provide the desired Wikidata item.
+
 
 
 ### Create Wikidata schema
