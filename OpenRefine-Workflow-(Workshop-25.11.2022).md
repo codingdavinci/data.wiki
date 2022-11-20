@@ -3,6 +3,7 @@ The following steps are the ones presented and worked with during the workshop o
 - Prepare data for reconciliation and uploading
   - Splitting a column into several columns
   - Trim leading whitespaces
+- Reconcile data
 
 ---
 
@@ -42,6 +43,10 @@ If you check the newly created column `Objekttypen 2`, you will notice that the 
 <img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
 
 After having executed this operation, there should be no whitespace before any values in this column.
+
+### Reconcile data
+
+After having cleaned out data it is now time to match them to existing Wikidata entities before uploading them. This is what is known as **reconciliation** and in this workshop it will be applied to three columns: `Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten` (the other columns have been already reconciled - or they will be used as literals, that is not linked with Wikidata items).  
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
