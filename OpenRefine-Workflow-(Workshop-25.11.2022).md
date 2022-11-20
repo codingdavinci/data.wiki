@@ -4,6 +4,7 @@ The following steps are the ones presented and worked with during the workshop o
 ### Import data
 <figure>
 <img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
+
 <figcaption>caption</figcaption>
 </figure>
 
