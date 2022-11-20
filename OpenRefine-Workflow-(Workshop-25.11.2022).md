@@ -3,11 +3,11 @@ The following steps are the ones presented and worked with during the workshop o
 
 ### Import data
 
-## Configure OpenRefine
-### Add german Wikidata reconciliation service
+### Configure OpenRefine
+#### Add german Wikidata reconciliation service
 
-## Transform data
-## Reconcile data
-## Create Wikidata schema
-## Check schema errors & warnings
-## Import data to Wikidata
+### Transform data
+### Reconcile data
+### Create Wikidata schema
+### Check schema errors & warnings
+### Import data to Wikidata
