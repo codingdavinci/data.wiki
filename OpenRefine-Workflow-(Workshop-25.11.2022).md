@@ -2,6 +2,7 @@ The following steps are the ones presented and worked with during the workshop o
 - Import data in OpenRefine
 - Prepare data for reconciliation and uploading
   - Splitting a column into several columns
+  - Trim leading whitespaces
 
 ---
 
@@ -10,15 +11,11 @@ The first step in our workflow is the import of the file (project), with contain
 
 <img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
 
-> caption
-
-After importing your data your screen should look like the following one:
+After importing your data your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
 ![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
 
->caption (open the image in a separate tab to see it larger)
-
-In order to have a better overview of your data, it is suggested that you switch your view to seeing all datasets in your screen. In order to do this, just click on "show `50` rows", as the example below shows:
+In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows", as the example below shows:
 
 <img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
 
