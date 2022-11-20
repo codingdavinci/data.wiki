@@ -23,6 +23,8 @@ A short introduction to **reconciliation**: Reconciliation is the process of mat
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes the editing of columns, as we will see in the following exercise.
 #### Splitting a column into several columns
+For this part we will work with the column `Objekttypen`. This column includes the types of objects that a CdV dataset may have: text, image, audio recording, video recording, software, and model. As this is information that we would like to have as part of the datasets' description on Wikidata, we will first need to reconcile it. However, there are some datasets that include more than one values in this column, e.g. 
+You can find this operation at Edit column → Split into several columns.... 
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
