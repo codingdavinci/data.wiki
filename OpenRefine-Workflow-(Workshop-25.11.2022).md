@@ -17,6 +17,7 @@ After importing your data your screen should look like the following one:
 >caption (open the image in a separate tab to see it larger)
 
 In order to have a better overview of your data, it is suggested that you switch your view to seeing all datasets in your screen. In order to do this, just click on "show `50` rows", as the example below shows:
+
 <img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
 
 > caption
