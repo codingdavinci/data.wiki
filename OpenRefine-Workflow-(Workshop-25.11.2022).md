@@ -60,14 +60,13 @@ After having clicked on `Start reconciling...` we get the following dialog box:
 
 <img width="901" alt="reconcileDialogBox" src="https://user-images.githubusercontent.com/2911489/202918407-79645ff3-8d4e-4fb1-adf7-c5b1f7bb95ca.png">
 
-In order to import the German Wikidata reconciliation service, we will have to click on `Add standard service...`
+In order to import the German Wikidata reconciliation service, we will have to click on `Add standard service...` and provide `https://wikidata.reconci.link/de/api` as the service's URL value. The service should be now added in our list of reconciliation services:
 
+<img width="210" alt="reconciliationServices" src="https://user-images.githubusercontent.com/2911489/202918796-37085876-32f3-4ee7-bab1-56a35452d9db.png">
 
-### Configure OpenRefine
-#### Add german Wikidata reconciliation service
+Now we are ready to proceed with the main reconciliazion function, which is identical for all columns.
+As a rule of thumb it is suggested that you always
 
-
-### Reconcile data
 ### Create Wikidata schema
 ### Check schema errors & warnings
 ### Import data to Wikidata
