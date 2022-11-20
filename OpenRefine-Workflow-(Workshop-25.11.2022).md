@@ -45,6 +45,12 @@ In the opened-up dialog box you get the possibility to define the separator (in 
 
 > caption
 
+#### Trim leading whitespaces
+If you check the newly created column `Objekttypen 2`, you will notice that the filled out cells (rows 11, 27, 37, etc.) have a whitespace before their values, and in order to reconcile these values, you will need first to trim these whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
+
+<img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
+
+After having executed this operation, there should be no whitespace before the values in this column.
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
