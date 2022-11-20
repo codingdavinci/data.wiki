@@ -31,8 +31,11 @@ Before we reconcile our data (= match them with Wikidata items) and upload them 
 #### Splitting a column into several columns
 For this part we will work with the column `Objekttypen`. This column includes the types of objects that a CdV dataset may have: text, image, audio recording, video recording, software, or model. As this is information that we would like to have in the dataset descriptions on Wikidata, we will first need to reconcile it. However, some datasets include more than one object types, e.g. the dataset of the Herzog Anton Ulrich-Museum (row 11), which has objects of type `Bild` and `Video`. In order to reconcile both values, we will first need to get them in separate columns.
 
-This is where the function of splitting a column into several columns comes in handy. 
-You can find this operation at Edit column → Split into several columns.... 
+This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Objekttypen`:
+
+<img width="416" alt="splittingColumns" src="https://user-images.githubusercontent.com/2911489/202912568-6368a1f7-af16-4a62-803f-661bb402e66a.png">
+
+> caption
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
