@@ -46,7 +46,12 @@ After having executed this operation, there should be no whitespace before any v
 
 ### Reconcile data
 
-After having cleaned out data it is now time to match them to existing Wikidata entities before uploading them. This is what is known as **reconciliation** and in this workshop it will be applied to three columns: `Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten` (the other columns have been already reconciled - or they will be used as literals, that is not linked with Wikidata items).  
+After having cleaned out data it is now time to match them to existing Wikidata entities before uploading them. This is what is known as **reconciliation** and in this workshop it will be applied to three columns: `Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`. The rest of the columns have been already reconciled (blue values) or they will be used as literals/strings or be ignored (plain text).
+
+For each of the three columns we will have to select the `Reconcile` option:
+ 
+<img width="309" alt="startReconciling" src="https://user-images.githubusercontent.com/2911489/202917903-08a86042-dc5c-4949-bd6b-7c85aaf0a517.png">
+
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
