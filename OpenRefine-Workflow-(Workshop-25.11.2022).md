@@ -32,16 +32,16 @@ This is where the function of splitting a column into several columns comes in h
 
 <img width="416" alt="splittingColumns" src="https://user-images.githubusercontent.com/2911489/202912568-6368a1f7-af16-4a62-803f-661bb402e66a.png">
 
-In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove the original column after splitting or not. It is suggested you uncheck the box at `Remove this column`, so that you can have at the end a better overview of the splitting process:
+In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. It is suggested that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process:
 
 <img width="505" alt="splitColumns_dialogBox" src="https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png">
 
 #### Trim leading whitespaces
-If you check the newly created column `Objekttypen 2`, you will notice that the filled out cells (rows 11, 27, 37, etc.) have a whitespace before their values, and in order to reconcile these values, you will need first to trim these whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
+If you check the newly created column `Objekttypen 2`, you will notice that the filled cells (rows 11, 27, 37, etc.) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
 
 <img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
 
-After having executed this operation, there should be no whitespace before the values in this column.
+After having executed this operation, there should be no whitespace before any values in this column.
 
 ### Configure OpenRefine
 #### Add german Wikidata reconciliation service
