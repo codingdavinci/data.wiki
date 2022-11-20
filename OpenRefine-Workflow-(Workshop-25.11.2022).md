@@ -15,15 +15,13 @@ After importing your data your screen should look like this (open eventually the
 
 ![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
 
-In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows", as the example below shows:
+In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows" on the top of your window:
 
 <img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
 
-> caption
+As you examine now your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually <u>reconciled</u> values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our datasets to Wikidata.
 
-As you examine your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually reconciled values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our dataset to Wikidata.
-
-A short introduction to **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
+A short hint on **reconciliation**: Reconciliation is the process of matching your dataset with that of an external source. We will work on it in one of the following steps.
 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes the editing of columns, as we will see in the following exercise.
