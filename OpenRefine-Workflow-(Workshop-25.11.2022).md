@@ -3,11 +3,11 @@ The following steps are the ones presented and worked with during the workshop o
 - [Prepare data for reconciliation and uploading](#prepare-data-for-reconciliation-and-uploading)
   - [Splitting a column into several columns](#splitting-a-column-into-several-columns)
   - [Trim leading whitespaces](#trim-leading-whitespaces)
-- Reconcile data
-  - Adding Wikidata reconciliation services
-  - Matching cell values to reconciliation results
-  - Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
-  - Mapping table for the `Lizenz der Metadaten` column
+- [Reconcile data](#reconcile-data)
+  - [Adding Wikidata reconciliation services](#adding-wikidata-reconciliation-services)
+  - [Matching cell values to reconciliation results](#matching-cell-values-to-reconciliation-results)
+  - [Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns](#mapping-table-for-the-objekttypen-1-and-objekttypen-2-columns)
+  - [Mapping table for the `Lizenz der Metadaten` column](#mapping-table-for-the-lizenz-der-metadaten-column)
 - Create Wikidata schema in OpenRefine
   - Create a new schema
   - Understanding the Wikidata schema architecture
