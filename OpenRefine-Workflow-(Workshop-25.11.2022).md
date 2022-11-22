@@ -85,10 +85,26 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 #### Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
 | Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
 | --- | --- | --- | --- |
+Text
+Bild
+Ton
+Video
+Software
+Modell
 
 #### Mapping table for the `Lizenz der Metadaten` column
 | Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
 | --- | --- | --- | --- |
+public domain
+CC0 1.0
+CC BY
+CC BY 3.0
+CC BY 3.0 DE
+CC BY 4.0
+CC BY-SA
+CC BY-SA 3.0
+CC BY-SA 3.0 DE
+CC BY-SA 4.0
 
 
 ### Create Wikidata schema
