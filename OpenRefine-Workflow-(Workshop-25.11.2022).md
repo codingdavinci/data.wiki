@@ -1,5 +1,5 @@
 The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only part of</u>** all necessary steps for uploading data to Wikidata via OpenRefine.
-- Import data in OpenRefine
+- [Import data in OpenRefine](#Import data in OpenRefine)
 - Prepare data for reconciliation and uploading
   - Splitting a column into several columns
   - Trim leading whitespaces
@@ -11,7 +11,7 @@ The following steps are the ones presented and worked with during the workshop o
 - Create Wikidata schema in OpenRefine
   - Create a new schema
   - Understanding the Wikidata schema architecture
-  - Construct the schema
+  - Fill the schema
 - Upload data (with schema)
 
 ---
@@ -156,7 +156,8 @@ The `Statements` section corresponds to the statements that constitute the core 
 
 <img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
 
-#### Construct the schema
+#### Fill the schema
+[add possibly a list/table of the statements+qualifiers to be filled out by the participants. use https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements and `schema.json` as basis]
 
 ### Upload data (with schema)
 
