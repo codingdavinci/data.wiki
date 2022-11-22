@@ -8,8 +8,9 @@ The following steps are the ones presented and worked with during the workshop o
   - Matching cell values to reconciliation results
   - Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
   - Mapping table for the `Lizenz der Metadaten` column
-- Upload data to Wikidata
-  - Create Wikidata schema
+- Create Wikidata schema
+  - Create a new schema
+  - Understanding the schema architecture
   - Upload data
 
 ---
@@ -111,14 +112,14 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 
 <br/><br/>
 
-### Upload data to Wikidata
+### Create Wikidata schema
 After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns. In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
 
 <img width="1242" alt="reconciledData" src="https://user-images.githubusercontent.com/2911489/203301508-6292f147-cdb4-4392-b1d2-28253efa2d5e.png">
 
-Our data is now ready to be uploaded, however **we need first to define a schema** for mapping our data to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
+Our data is now ready to be uploaded, however **we need first to create a schema** for mapping our data to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
 
-#### Create Wikidata schema
+#### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Externsions drop-down menu:
 
 <img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
@@ -129,12 +130,19 @@ You should now be able see something similar to the image below. What you see is
 
 We are now ready to start creating the schema, and for this we need first to select the option `+ add item`.
 
-By doing this we see the main skeleton of the schema, which includes the three main components of a Wikidata item:
+#### Understanding the schema architecture
+
+After clicking on `+ add item`, we see the main skeleton of the schema, which includes the three main components of a Wikidata item:
 - Wikidata instance (title)
 - Terms
 - Statements
 
 <img width="1117" alt="emptySchema2" src="https://user-images.githubusercontent.com/2911489/203320156-3e97ff4c-c11c-4dd1-95c5-a665fead40c7.png">
+
+These areas correspond to the main areas of a Wikidata item, as we can see in the [example](https://www.wikidata.org/wiki/Q115283337) below:
+
+<img width="1063" alt="itemExample" src="https://user-images.githubusercontent.com/2911489/203321174-03201bbb-e3b4-44d1-86fd-e4a7b526adbf.png">
+
 
  
 
