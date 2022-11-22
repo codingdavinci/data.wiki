@@ -129,6 +129,15 @@ You should now be able see something similar to the image below. What you see is
 
 We are now ready to start creating the schema, and for this we need first to select the option `+ add item`.
 
+By doing this we see the main skeleton of the schema, which includes the three main components of a Wikidata item:
+- Wikidata instance (title)
+- Terms
+- Statements
+
+<img width="1117" alt="emptySchema2" src="https://user-images.githubusercontent.com/2911489/203320156-3e97ff4c-c11c-4dd1-95c5-a665fead40c7.png">
+
+ 
+
 
 #### Upload data
 
