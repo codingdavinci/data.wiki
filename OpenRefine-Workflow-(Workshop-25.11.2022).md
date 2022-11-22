@@ -108,9 +108,15 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 | CC BY-SA 3.0 | [Q14946043](https://www.wikidata.org/wiki/Q14946043) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Generisch | Creative Commons Attribution-ShareAlike 3.0 Unported |
 | CC BY-SA 3.0 DE | [Q42716613](https://www.wikidata.org/wiki/Q42716613) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Deutschland | Creative Commons Attribution-ShareAlike 3.0 Germany |
 | CC BY-SA 4.0 | [Q18199165](https://www.wikidata.org/wiki/Q18199165) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 international | Creative Commons Attribution-ShareAlike 4.0 International |
-<br/><br/><br/>
+
+<br/><br/>
 
 ### Upload data to Wikidata
+After the reconciliation process has been completed, you should now see a green indication on top of all reconciled columns. In the following image, the columns `Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten` were reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than German).
+
+<img width="1242" alt="reconciledData" src="https://user-images.githubusercontent.com/2911489/203301508-6292f147-cdb4-4392-b1d2-28253efa2d5e.png">
+
+
 #### Create Wikidata schema
 #### Upload data
 
