@@ -97,9 +97,9 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 | --- | --- | --- | --- |
 | public domain | [Q7257361](https://www.wikidata.org/wiki/Q7257361) | [no label] | Creative Commons Public Domain Mark |
 | CC0 1.0 | [Q6938433](https://www.wikidata.org/wiki/Q6938433) | CC0 | CC0 |
-CC BY
-CC BY 3.0
-CC BY 3.0 DE
+| CC BY | [Q6905323](https://www.wikidata.org/wiki/Q6905323) | Creative Commons Namensnennung | Creative Commons Attribution |
+| CC BY 3.0 | [Q14947546](https://www.wikidata.org/wiki/Q14947546) | Creative Commons Namensnennung 3.0 Unported | Creative Commons Attribution 3.0 Unported |
+| CC BY 3.0 DE | [Q62619894](https://www.wikidata.org/wiki/Q62619894) | Creative-Commons-Lizenz „Namensnennung 3.0 Deutschland“ | Creative Commons Attribution 3.0 Germany |
 CC BY 4.0
 CC BY-SA
 CC BY-SA 3.0
