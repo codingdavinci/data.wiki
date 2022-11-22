@@ -146,6 +146,8 @@ These areas correspond to the main areas of a Wikidata item, as we can see in th
 
 <img width="1063" alt="itemExample" src="https://user-images.githubusercontent.com/2911489/203321174-03201bbb-e3b4-44d1-86fd-e4a7b526adbf.png">
 
+##### <u>Terms</u>
+
 By expanding the `Terms` section of the schema, we can see that we have the possibility to add values for `Label`, `Description` and `Alias`. 
 
 <img width="1133" alt="emptySchema3" src="https://user-images.githubusercontent.com/2911489/203330015-0ba81006-0b32-4eb9-805c-124cb6232d7b.png">
@@ -153,6 +155,8 @@ By expanding the `Terms` section of the schema, we can see that we have the poss
 These terms together with `lang` correspond to the retrospective terms section of a Wikidata item:
 
 <img width="1063" alt="itemExample_2" src="https://user-images.githubusercontent.com/2911489/203330073-5f2c8619-dc5c-4bba-8a47-405d0eea0f65.png">
+
+##### <u>Statements</u>
 
 The `Statements` section corresponds to the statements that constitute the core of a Wikidata item's description and follow the triple principle of `Subject (Item)` → `Predicate (Property)` → `Object (Item/Value)`. Many such statements can be refined with `qualifiers`, that can add information and refine the stated concepts. The following example on the English writer [Douglas Adams](https://www.wikidata.org/wiki/Q42) is indicative of this structure:
 
