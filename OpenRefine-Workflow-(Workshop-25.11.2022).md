@@ -87,10 +87,10 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 | --- | --- | --- | --- |
 | Text | [Q234460](https://www.wikidata.org/wiki/Q234460) | Text | text |
 | Bild | [Q478798](https://www.wikidata.org/wiki/Q478798) | Abbild | image |
-Ton
-Video
-Software
-Modell
+| Ton | [Q3302947](https://www.wikidata.org/wiki/Q3302947) | Tonaufnahme | audio recording |
+| Video | [Q34508](https://www.wikidata.org/wiki/Q34508) | Videotechnik | video recording |
+| Software | [Q7397](https://www.wikidata.org/wiki/Q7397) | Software | software |
+| Modell | [Q1979154](https://www.wikidata.org/wiki/Q1979154) | Modell | model |
 
 #### Mapping table for the `Lizenz der Metadaten` column
 | Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
