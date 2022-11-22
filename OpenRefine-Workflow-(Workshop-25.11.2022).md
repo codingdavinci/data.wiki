@@ -1,8 +1,8 @@
 The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only part of</u>** all necessary steps for uploading data to Wikidata via OpenRefine.
-- [Import data in OpenRefine](#Import data in OpenRefine)
-- Prepare data for reconciliation and uploading
-  - Splitting a column into several columns
-  - Trim leading whitespaces
+- [Import data in OpenRefine](#import-data-in-openrefine)
+- [Prepare data for reconciliation and uploading](#prepare-data-for-reconciliation-and-uploading)
+  - [Splitting a column into several columns](#splitting-a-column-into-several-columns)
+  - [Trim leading whitespaces](#trim-leading-whitespaces)
 - Reconcile data
   - Adding Wikidata reconciliation services
   - Matching cell values to reconciliation results
