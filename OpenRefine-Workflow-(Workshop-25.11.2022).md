@@ -119,6 +119,15 @@ After the reconciliation process has been completed, you should now see a green 
 Our data is now ready to be uploaded, however **we need first to define a schema** for mapping our data to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
 
 #### Create Wikidata schema
+In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Externsions drop-down menu:
+
+<img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
+
+You should now be able see something similar to the image below:
+
+<img width="1130" alt="emptySchema" src="https://user-images.githubusercontent.com/2911489/203305768-b64ea0f0-3999-4447-a08d-d9aafbc8ec91.png">
+
+
 #### Upload data
 
 ### Create Wikidata schema
