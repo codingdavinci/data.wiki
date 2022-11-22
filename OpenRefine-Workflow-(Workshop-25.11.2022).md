@@ -123,11 +123,11 @@ In order to create the Wikidata schema, we will need first to select the option 
 
 <img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
 
-You should now be able see something similar to the image below:
+You should now be able see something similar to the image below. What you see is the columns names (the reconciled ones having a green bar underneath them):
 
-<img width="1130" alt="emptySchema" src="https://user-images.githubusercontent.com/2911489/203305768-b64ea0f0-3999-4447-a08d-d9aafbc8ec91.png">
+<img width="1130" alt="emptySchema" src="https://user-images.githubusercontent.com/2911489/203307224-bdef26b7-e137-4167-b97d-0e94b26066b2.png">
 
-What you see is the columns names (the reconciled ones having a green bar underneath them).
+We are now ready to start creating the schema, and for this we need to select the option `+ add item`.
 
 
 #### Upload data
