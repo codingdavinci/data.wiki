@@ -151,7 +151,7 @@ These terms together with `lang` correspond to the retrospective terms section o
 
 <img width="1063" alt="itemExample_2" src="https://user-images.githubusercontent.com/2911489/203330073-5f2c8619-dc5c-4bba-8a47-405d0eea0f65.png">
 
-
+The `Statements` section corresponds to the statements that constitute the core of a Wikidata item's description and follow the triple principle of `Subject (Item)` --> `Predicate (Property)` --> `Object (Item)`. Many such statements can be refined with `qualifiers`, that can add information and refine the stated concepts.
 
  
 
