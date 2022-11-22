@@ -151,13 +151,14 @@ These terms together with `lang` correspond to the retrospective terms section o
 
 <img width="1063" alt="itemExample_2" src="https://user-images.githubusercontent.com/2911489/203330073-5f2c8619-dc5c-4bba-8a47-405d0eea0f65.png">
 
-The `Statements` section corresponds to the statements that constitute the core of a Wikidata item's description and follow the triple principle of `Subject (Item)` --> `Predicate (Property)` --> `Object (Item)`. Many such statements can be refined with `qualifiers`, that can add information and refine the stated concepts.
+The `Statements` section corresponds to the statements that constitute the core of a Wikidata item's description and follow the triple principle of `Subject (Item)` → `Predicate (Property)` → `Object (Item/Value)`. Many such statements can be refined with `qualifiers`, that can add information and refine the stated concepts. The following example on the English writer [Douglas Adams](https://www.wikidata.org/wiki/Q42) is indicative of this structure:
+
+<img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
+
 
  
 
 
-#### Upload data
 
-### Create Wikidata schema
-### Check schema errors & warnings
-### Import data to Wikidata
+<!--- ### Check schema errors & warnings
+### Import data to Wikidata --->
