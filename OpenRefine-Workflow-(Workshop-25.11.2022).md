@@ -113,7 +113,7 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 <br/><br/>
 
 ### Create Wikidata schema
-After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns. In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
+After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns. <u>Note:</u> In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
 
 <img width="1242" alt="reconciledData" src="https://user-images.githubusercontent.com/2911489/203301508-6292f147-cdb4-4392-b1d2-28253efa2d5e.png">
 
