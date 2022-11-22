@@ -102,9 +102,9 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 | CC BY 3.0 DE | [Q62619894](https://www.wikidata.org/wiki/Q62619894) | Creative-Commons-Lizenz „Namensnennung 3.0 Deutschland“ | Creative Commons Attribution 3.0 Germany |
 | CC BY 4.0 | [Q20007257](https://www.wikidata.org/wiki/Q20007257) | Creative Commons Namensnennung 4.0 International | Creative Commons Attribution 4.0 International |
 | CC BY-SA | [Q6905942](https://www.wikidata.org/wiki/Q6905942) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen | Creative Commons Attribution-ShareAlike |
-CC BY-SA 3.0
-CC BY-SA 3.0 DE
-CC BY-SA 4.0
+| CC BY-SA 3.0 | [Q14946043](https://www.wikidata.org/wiki/Q14946043) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Generisch | Creative Commons Attribution-ShareAlike 3.0 Unported |
+| CC BY-SA 3.0 DE | [Q42716613](https://www.wikidata.org/wiki/Q42716613) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Deutschland | Creative Commons Attribution-ShareAlike 3.0 Germany |
+| CC BY-SA 4.0 | [Q18199165](https://www.wikidata.org/wiki/Q18199165) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 international | Creative Commons Attribution-ShareAlike 4.0 International |
 
 
 ### Create Wikidata schema
