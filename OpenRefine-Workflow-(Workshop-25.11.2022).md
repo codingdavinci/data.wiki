@@ -95,8 +95,8 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 #### Mapping table for the `Lizenz der Metadaten` column
 | Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
 | --- | --- | --- | --- |
-public domain
-CC0 1.0
+| public domain | [Q7257361](https://www.wikidata.org/wiki/Q7257361) | [no label] | Creative Commons Public Domain Mark |
+| CC0 1.0 | [Q6938433](https://www.wikidata.org/wiki/Q6938433) | CC0 | CC0 |
 CC BY
 CC BY 3.0
 CC BY 3.0 DE
