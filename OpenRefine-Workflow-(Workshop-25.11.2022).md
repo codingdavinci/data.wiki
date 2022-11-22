@@ -83,7 +83,12 @@ After the Wikiata reconciliation has been completed, each cell should get a list
 According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the **mapping tables** below and determine which value among the reconciliation results should be chosen. <u>It must be noted</u> that possibly a desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to search for the desired Wikidata item ourselves. If Wikidata doesn't have a matching item at all (which is not the case in this project), one can create a new item by clicking on `Create new item`. If the item has been indeed listed in the results (e.g. `Abbild` in the example above), we can click on its `double tick symbol`, in order to match the item to this cell and all identical ones.
 
 #### Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
+| Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
+| --- | --- | --- | --- |
+
 #### Mapping table for the `Lizenz der Metadaten` column
+| Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
+| --- | --- | --- | --- |
 
 
 ### Create Wikidata schema
