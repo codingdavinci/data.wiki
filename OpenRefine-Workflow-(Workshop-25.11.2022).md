@@ -127,6 +127,8 @@ You should now be able see something similar to the image below:
 
 <img width="1130" alt="emptySchema" src="https://user-images.githubusercontent.com/2911489/203305768-b64ea0f0-3999-4447-a08d-d9aafbc8ec91.png">
 
+What you see is the columns names (the reconciled ones having a green bar underneath them).
+
 
 #### Upload data
 
