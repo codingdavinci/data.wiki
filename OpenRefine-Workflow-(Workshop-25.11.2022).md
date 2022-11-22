@@ -8,6 +8,9 @@ The following steps are the ones presented and worked with during the workshop o
   - Matching cell values to reconciliation results
   - Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
   - Mapping table for the `Lizenz der Metadaten` column
+- Upload data to Wikidata
+  - Create Wikidata schema
+  - Upload data
 
 ---
 
@@ -105,7 +108,11 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 | CC BY-SA 3.0 | [Q14946043](https://www.wikidata.org/wiki/Q14946043) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Generisch | Creative Commons Attribution-ShareAlike 3.0 Unported |
 | CC BY-SA 3.0 DE | [Q42716613](https://www.wikidata.org/wiki/Q42716613) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Deutschland | Creative Commons Attribution-ShareAlike 3.0 Germany |
 | CC BY-SA 4.0 | [Q18199165](https://www.wikidata.org/wiki/Q18199165) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 international | Creative Commons Attribution-ShareAlike 4.0 International |
+<br/><br/><br/>
 
+### Upload data to Wikidata
+#### Create Wikidata schema
+#### Upload data
 
 ### Create Wikidata schema
 ### Check schema errors & warnings
