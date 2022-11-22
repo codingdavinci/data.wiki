@@ -10,7 +10,7 @@ The following steps are the ones presented and worked with during the workshop o
   - Mapping table for the `Lizenz der Metadaten` column
 - Create Wikidata schema in OpenRefine
   - Create a new schema
-  - Understanding the schema architecture
+  - Understanding the Wikidata schema architecture
   - Upload data
 
 ---
@@ -130,7 +130,7 @@ You should now be able see something similar to the image below. What you see is
 
 We are now ready to start creating the schema, and for this we need first to select the option `+ add item`.
 
-#### Understanding the schema architecture
+#### Understanding the Wikidata schema architecture
 
 After clicking on `+ add item`, we see the main skeleton of the schema, which includes the three main components of a Wikidata item:
 - Wikidata instance (title)
