@@ -26,7 +26,7 @@ In order to have a better overview of your data, it is also suggested that you s
 
 As you examine now your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually <u>reconciled</u> values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our datasets to Wikidata.
 
-A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.
+A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.<br/><br/><br/>
 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
@@ -46,7 +46,7 @@ If you check the newly created column `Objekttypen 2`, you will notice that the 
 
 <img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
 
-After having executed this operation, there should be no whitespace before any values in this column.
+After having executed this operation, there should be no whitespace before any values in this column.<br/><br/><br/>
 
 ### Reconcile data
 
@@ -80,7 +80,7 @@ After the Wikiata reconciliation has been completed, each cell should get a list
 
 <img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
 
-According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the **mapping tables** below and determine which value should be chosen among the reconciliation results. <u>It must be noted</u> that it is possible that the desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to provide the desired Wikidata item ourselves. If Wikidata doesn't have a matching item for the cell value at all (this is not the case in this project), one can create a new one by clicking on `Create new item`. If the desired item is found indeed in the results list (e.g. `Abbild` in the example above), we can click on the `double tick symbol` in front of the item, in order to match it to this and all identical cells.
+According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the **mapping tables** below and determine which value among the reconciliation results should be chosen. <u>It must be noted</u> that possibly a desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to search for the desired Wikidata item ourselves. If Wikidata doesn't have a matching item at all (which is not the case in this project), one can create a new item by clicking on `Create new item`. If the item has been indeed listed in the results (e.g. `Abbild` in the example above), we can click on its `double tick symbol`, in order to match the item to this cell and all identical ones.
 
 #### Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
 #### Mapping table for the `Lizenz der Metadaten` column
