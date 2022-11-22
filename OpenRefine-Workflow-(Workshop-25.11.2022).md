@@ -85,8 +85,8 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 #### Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
 | Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
 | --- | --- | --- | --- |
-Text
-Bild
+| Text | [Q234460](https://www.wikidata.org/wiki/Q234460) | Text | text |
+| Bild | [Q478798](https://www.wikidata.org/wiki/Q478798) | Abbild | image |
 Ton
 Video
 Software
