@@ -1,4 +1,4 @@
-The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only part of</u>** all necessary steps for uploading data to Wikidata via OpenRefine.
+The following steps are the ones presented and worked with during the workshop on November 25th, 2022. This list is **<u>only indicative (part)</u>** of all necessary steps for uploading data to Wikidata via OpenRefine.
 - [Import data in OpenRefine](#import-data-in-openrefine)
 - [Prepare data for reconciliation and uploading](#prepare-data-for-reconciliation-and-uploading)
   - [Splitting a column into several columns](#splitting-a-column-into-several-columns)
@@ -8,9 +8,9 @@ The following steps are the ones presented and worked with during the workshop o
   - [Matching cell values to reconciliation results](#matching-cell-values-to-reconciliation-results)
   - [Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns](#mapping-table-for-the-objekttypen-1-and-objekttypen-2-columns)
   - [Mapping table for the `Lizenz der Metadaten` column](#mapping-table-for-the-lizenz-der-metadaten-column)
-- Create Wikidata schema in OpenRefine
-  - Create a new schema
-  - Understanding the Wikidata schema architecture
+- [Create Wikidata schema in OpenRefine](#create-wikidata-schema-in-openrefine)
+  - [Create a new schema](#create-a-new-schema)
+  - [Understanding the Wikidata schema architecture](#understanding-the-wikidata-schema-architecture)
   - Fill the schema
 - Upload data (with schema)
 
