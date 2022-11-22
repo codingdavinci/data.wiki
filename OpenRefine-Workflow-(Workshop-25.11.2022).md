@@ -114,7 +114,9 @@ According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject
 <br/><br/>
 
 ### Create Wikidata schema in OpenRefine
-After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns. <u>Note:</u> In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
+After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [datasets_Reconciled_noSchema.tar.gz](https://github.com/codingdavinci/data/blob/main/workshops/workshop_20221125/datasets_Reconciled_noSchema.tar.gz) 
+
+<u>Note:</u> In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
 
 <img width="1242" alt="reconciledData" src="https://user-images.githubusercontent.com/2911489/203301508-6292f147-cdb4-4392-b1d2-28253efa2d5e.png">
 
@@ -157,7 +159,7 @@ The `Statements` section corresponds to the statements that constitute the core 
 <img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
 
 #### Fill the schema
-[add possibly a list/table of the statements+qualifiers to be filled out by the participants. use https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements and `schema.json` as basis]
+[add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/blob/main/workshops/workshop_20221125/schema.json) as basis]
 
 ### Upload data (with schema)
 
