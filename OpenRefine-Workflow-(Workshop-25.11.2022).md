@@ -124,7 +124,7 @@ After the reconciliation process has been completed, you should now see a green 
 Our data is now ready to be uploaded, however **we need first to create a schema** for mapping our data to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
 
 #### Create a new schema
-In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Externsions drop-down menu:
+In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
 
 <img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
 
@@ -174,7 +174,21 @@ After the schema has been completed your screen should look like this (open even
 If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: 
 [datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)
 
- 
+In order to upload edits to Wikidata, we will need first to select the option `Upload edits to Wikibase...` in the Extensions drop-down menu:
+
+![image](https://user-images.githubusercontent.com/1244398/203613733-a1413675-aec0-45be-bfe5-c8105d75c65e.png)
+
+If you are not logged in to Wikidata yet, a login popup will open.
+
+![image](https://user-images.githubusercontent.com/1244398/203614727-608ff791-c696-4499-aa3c-38c4355a7abb.png)
+
+Enter your Wikidata account login data at `Username` and `Password` and then click `Log in`. 
+
+An info popup will be displayed, which you should skip for now.
+
+![image](https://user-images.githubusercontent.com/1244398/203616393-87fb3851-3569-4c22-92b9-6224848bda20.png)
+
+
 
 
 
