@@ -184,17 +184,17 @@ Use column `Datenset (reconciled)` as basis.
 | creator [P170](https://www.wikidata.org/wiki/Property:P170) | column: `Institution (reconciled)` | - | - |
 | described at URL [P973](https://www.wikidata.org/wiki/Property:P973) | column: `URL (CdV)` | language of work | German [Q188](https://www.wikidata.org/wiki/Q188) |
 
-<br/><br/>
-
-<!--- ### Quality assurance / Check schema errors & warnings --->
-
-### Upload data
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
 ![image](https://user-images.githubusercontent.com/1244398/203610699-a95a3ce8-aeb9-4047-98da-96074a8c7d88.png)
 
-If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: 
-[datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)
+<br/><br/>
+
+### Upload data
+
+
+<!--- If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: 
+[datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz) --->
 
 In order to upload edits to Wikidata, we will need first to select the option `Upload edits to Wikibase...` in the Extensions drop-down menu:
 
@@ -215,3 +215,5 @@ Before uploading edits to Wikidata, the number of edits and the warnings ignored
 ![image](https://user-images.githubusercontent.com/1244398/203619301-953ab3ea-c46b-4bc9-bec6-e3279291d94c.png)
 
 If you are really sure that the edits can be uploaded, include a meaningful description of the edit at `summary`, e.g. "Upload Coding da Vinci datasets", and then click `Upload edits`. That's all.
+
+<!--- ### Quality assurance / Check schema errors & warnings --->
