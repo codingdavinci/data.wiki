@@ -188,13 +188,10 @@ After the schema has been completed your screen should look like this (open even
 
 ![image](https://user-images.githubusercontent.com/1244398/203610699-a95a3ce8-aeb9-4047-98da-96074a8c7d88.png)
 
-<br/><br/>
+<u>Note</u>: The above schema is only **<u>part</u>** of the whole schema to be used when uploading the CdV datasets to Wikidata. If you want to work on the rest of the schema, you are advised to use the data model described in the [WikiProject](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) as your basis for creating `statements` and adding `qualifiers`, where necessary. You can also check with the final version of the project file([datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)), to see how the end schema should look like in OpenRefine.
+<br/><br/><br/>
 
 ### Upload data
-
-
-<!--- If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: 
-[datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz) --->
 
 In order to upload edits to Wikidata, we will need first to select the option `Upload edits to Wikibase...` in the Extensions drop-down menu:
 
