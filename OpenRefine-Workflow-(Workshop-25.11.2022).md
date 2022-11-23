@@ -167,7 +167,12 @@ The `Statements` section corresponds to the statements that constitute the core 
 [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis]
 
 ### Upload data (with schema)
+After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
+![image](https://user-images.githubusercontent.com/1244398/203610699-a95a3ce8-aeb9-4047-98da-96074a8c7d88.png)
+
+If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: 
+[datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)
 
  
 
