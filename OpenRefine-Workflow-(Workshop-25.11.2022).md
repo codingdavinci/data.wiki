@@ -166,6 +166,8 @@ The `Statements` section corresponds to the statements that constitute the core 
 #### Fill the schema
 [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis]
 
+<!--- ### Check schema errors & warnings --->
+
 ### Upload data (with schema)
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
@@ -184,13 +186,12 @@ If you are not logged in to Wikidata yet, a login popup will open.
 
 Enter your Wikidata account login data at `Username` and `Password` and then click `Log in`. 
 
-An info popup will be displayed, which you should skip for now.
+An info popup will be displayed, which you should skip for now, click `Ok`. 
 
 ![image](https://user-images.githubusercontent.com/1244398/203616393-87fb3851-3569-4c22-92b9-6224848bda20.png)
 
+Before uploading edits to Wikidata, the number of edits and the warnings ignored so far are displayed as a precaution. 
 
+![image](https://user-images.githubusercontent.com/1244398/203619301-953ab3ea-c46b-4bc9-bec6-e3279291d94c.png)
 
-
-
-<!--- ### Check schema errors & warnings
-### Import data to Wikidata --->
+If you are really sure that the edits can be uploaded, include a meaningful description of the edit at `summary`, e.g. "Upload Coding da Vinci datasets", and then click `Upload edits`. That's all.
