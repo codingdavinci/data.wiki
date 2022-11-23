@@ -17,7 +17,8 @@ The following steps are the ones presented and worked with during the workshop o
 ---
 
 ### Import data in OpenRefine
-The first step in our workflow is the import of the project file, with contains the data to be uploaded to Wikidata: [datasets_notReconciled.tar.gz](https://github.com/codingdavinci/data/blob/main/workshops/workshop_20221125/datasets_notReconciled.tar.gz)
+The first step in our workflow is the import of the project file, with contains the data to be uploaded to Wikidata: [datasets_notReconciled.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_notReconciled.tar.gz)
+
 
 <img width="505" alt="importData" src="https://user-images.githubusercontent.com/2911489/202906655-4e894fb1-f09f-4fd9-a509-5a26ea648aaa.png">
 
