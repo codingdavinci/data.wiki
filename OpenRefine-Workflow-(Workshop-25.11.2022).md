@@ -163,12 +163,12 @@ The `Statements` section corresponds to the statements that constitute the core 
 <img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
 
 #### Fill the schema
-[add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis]
+<!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
-### Reconciled items
+##### Reconciled items
 Use column `Datenset (reconciled)` as basis.
 
-### Terms
+##### Terms
 | Schema terms | Language | Column |
 | --- | --- | --- |
 | Label | en | Datenset [en] |
@@ -176,7 +176,7 @@ Use column `Datenset (reconciled)` as basis.
 | Description | en | Beschreibung [en] |
 | Description | de | Beschreibung [de] |
 
-### Statements
+##### Statements
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
 | instance of [P31](https://www.wikidata.org/wiki/Property:P31) | fixed value: open data [Q309901](https://www.wikidata.org/wiki/Q309901) | - | - |
