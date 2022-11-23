@@ -165,10 +165,10 @@ The `Statements` section corresponds to the statements that constitute the core 
 #### Fill the schema
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
-##### Reconciled items
+##### <u>Reconciled items</u>
 Use column `Datenset (reconciled)` as basis.
 
-##### Terms
+##### <u>Terms</u>
 | Schema terms | Language | Column |
 | --- | --- | --- |
 | Label | en | Datenset [en] |
@@ -176,7 +176,7 @@ Use column `Datenset (reconciled)` as basis.
 | Description | en | Beschreibung [en] |
 | Description | de | Beschreibung [de] |
 
-##### Statements
+##### <u>Statements</u>
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
 | instance of [P31](https://www.wikidata.org/wiki/Property:P31) | fixed value: open data [Q309901](https://www.wikidata.org/wiki/Q309901) | - | - |
@@ -184,8 +184,7 @@ Use column `Datenset (reconciled)` as basis.
 | creator [P170](https://www.wikidata.org/wiki/Property:P170) | column: `Institution (reconciled)` | - | - |
 | described at URL [P973](https://www.wikidata.org/wiki/Property:P973) | column: `URL (CdV)` | language of work | German [Q188](https://www.wikidata.org/wiki/Q188) |
 
-
-
+<br/><br/>
 
 <!--- ### Quality assurance / Check schema errors & warnings --->
 
