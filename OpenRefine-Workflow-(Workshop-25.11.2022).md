@@ -189,10 +189,13 @@ Now `add terms` to the schema to specify Wikidata item label and description for
 ![create-wikidata-schema-part-2](https://user-images.githubusercontent.com/1244398/203787919-ad7b1619-440b-4bb2-b4b3-0037b1814e1c.gif)
 
 ##### <u>Statements</u>
+Now `add statements` to the schema to specify which Wikidata properties or qualifiers the values in the columns should be assigned to for each row. 
+You can also specify fix values for Wikidata properties and qualifiers that all items should have in common.
+
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
 | instance of ([P31](https://www.wikidata.org/wiki/Property:P31)) | fix value: open data ([Q309901](https://www.wikidata.org/wiki/Q309901)) | - | - |
-| ~ | fix value: data set [Q1172284](https://www.wikidata.org/wiki/Q1172284) | - | - |
+| ~ | fix value: data set ([Q1172284](https://www.wikidata.org/wiki/Q1172284)) | - | - |
 | creator ([P170](https://www.wikidata.org/wiki/Property:P170)) | column: `Institution (reconciled)` | - | - |
 | described at URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column: `URL (CdV)` | language of work | German ([Q188](https://www.wikidata.org/wiki/Q188)) |
 
