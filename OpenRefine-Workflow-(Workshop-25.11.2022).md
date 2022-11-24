@@ -176,20 +176,20 @@ Use column `Datenset (reconciled)` as basis.
 ![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
 ##### <u>Terms</u>
-| Schema terms | Language | Column |
+| Schema terms | Language | Terms values |
 | --- | --- | --- |
-| Label | en | Datenset [en] |
-| Label | de | Datenset [de] |
-| Description | en | Beschreibung [en] |
-| Description | de | Beschreibung [de] |
+| Label | en | column: `Datenset [en]` |
+| Label | de | column: `Datenset [de]` |
+| Description | en | column: `Beschreibung [en]` |
+| Description | de | column: `Beschreibung [de]` |
 
 ![create-wikidata-schema-part-2](https://user-images.githubusercontent.com/1244398/203787919-ad7b1619-440b-4bb2-b4b3-0037b1814e1c.gif)
 
 ##### <u>Statements</u>
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
-| instance of [P31](https://www.wikidata.org/wiki/Property:P31) | fixed value: open data [Q309901](https://www.wikidata.org/wiki/Q309901) | - | - |
-| ~ | fixed value: data set [Q1172284](https://www.wikidata.org/wiki/Q1172284) | - | - |
+| instance of [P31](https://www.wikidata.org/wiki/Property:P31) | fix value: open data [Q309901](https://www.wikidata.org/wiki/Q309901) | - | - |
+| ~ | fix value: data set [Q1172284](https://www.wikidata.org/wiki/Q1172284) | - | - |
 | creator [P170](https://www.wikidata.org/wiki/Property:P170) | column: `Institution (reconciled)` | - | - |
 | described at URL [P973](https://www.wikidata.org/wiki/Property:P973) | column: `URL (CdV)` | language of work | German [Q188](https://www.wikidata.org/wiki/Q188) |
 
