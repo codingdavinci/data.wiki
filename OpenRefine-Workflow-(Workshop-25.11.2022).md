@@ -168,15 +168,18 @@ The `Statements` section corresponds to the statements that constitute the core 
 <img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
 
 #### Fill the schema
+The schema is used to describe how the data in each row is mapped to Wikidata property values.
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
 ##### <u>Reconciled items</u>
-Use column `Datenset (reconciled)` as basis.
+First `add item` in the schema and drag & drop a reconciled column `Datenset (reconciled)` there. 
 
 ![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
 ##### <u>Terms</u>
-| Schema terms | Language | Terms values |
+Now `add terms` to the schema to specify Wikidata item label and description for different languages.
+
+| Schema terms | Language | Term values |
 | --- | --- | --- |
 | Label | en | column: `Datenset [en]` |
 | Label | de | column: `Datenset [de]` |
