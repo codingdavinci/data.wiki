@@ -193,6 +193,8 @@ Use column `Datenset (reconciled)` as basis.
 | creator [P170](https://www.wikidata.org/wiki/Property:P170) | column: `Institution (reconciled)` | - | - |
 | described at URL [P973](https://www.wikidata.org/wiki/Property:P973) | column: `URL (CdV)` | language of work | German [Q188](https://www.wikidata.org/wiki/Q188) |
 
+![create-wikidata-schema-part-3](https://user-images.githubusercontent.com/1244398/203798412-fef75263-46c2-4484-b850-02d9e68a94bf.gif)
+
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
 ![image](https://user-images.githubusercontent.com/1244398/203610699-a95a3ce8-aeb9-4047-98da-96074a8c7d88.png)
