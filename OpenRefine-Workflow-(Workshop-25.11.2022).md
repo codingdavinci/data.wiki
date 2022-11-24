@@ -178,6 +178,8 @@ Use column `Datenset (reconciled)` as basis.
 | Description | en | Beschreibung [en] |
 | Description | de | Beschreibung [de] |
 
+![create-wikidata-schema-part-2](https://user-images.githubusercontent.com/1244398/203787919-ad7b1619-440b-4bb2-b4b3-0037b1814e1c.gif)
+
 ##### <u>Statements</u>
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
