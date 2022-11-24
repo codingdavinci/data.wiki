@@ -168,7 +168,7 @@ The `Statements` section corresponds to the statements that constitute the core 
 ##### <u>Reconciled items</u>
 Use column `Datenset (reconciled)` as basis.
 
-![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203780334-34d622f0-c347-47a1-9264-fd9051c242ec.gif)
+![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
 ##### <u>Terms</u>
 | Schema terms | Language | Column |
