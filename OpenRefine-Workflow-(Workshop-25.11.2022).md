@@ -172,7 +172,7 @@ The schema is used to describe how the data in each row is mapped to Wikidata pr
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
 ##### <u>Reconciled items</u>
-First `add item` in the schema and drag & drop a reconciled column `Datenset (reconciled)` there. 
+First `add item` in the schema and drag & drop the reconciled column `Datenset (reconciled)` there (since we are creating Wikidata instances/items for each dataset). 
 
 ![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
