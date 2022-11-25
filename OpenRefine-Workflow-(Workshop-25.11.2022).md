@@ -177,7 +177,7 @@ First `add item` in the schema and drag & drop the reconciled column `Datenset (
 ![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
 ##### <u>Terms</u>
-Now `add terms` to the schema to specify Wikidata item label and description for different languages.
+Now `add terms` to the schema to specify the Wikidata item label and description for different languages.
 
 | Schema terms | Language | Term values |
 | --- | --- | --- |
