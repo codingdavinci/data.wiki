@@ -197,7 +197,7 @@ You can also specify fix values for Wikidata properties and qualifiers that all 
 | instance of ([P31](https://www.wikidata.org/wiki/Property:P31)) | fix value: open data ([Q309901](https://www.wikidata.org/wiki/Q309901)) | - | - |
 | ~ | fix value: data set ([Q1172284](https://www.wikidata.org/wiki/Q1172284)) | - | - |
 | creator ([P170](https://www.wikidata.org/wiki/Property:P170)) | column: `Institution (reconciled)` | - | - |
-| described at URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column: `URL (CdV)` | language of work | German ([Q188](https://www.wikidata.org/wiki/Q188)) |
+| described at URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column: `URL (CdV)` | language of work or name ([P407](https://www.wikidata.org/wiki/Property:P407)) | German ([Q188](https://www.wikidata.org/wiki/Q188)) |
 
 ![create-wikidata-schema-part-3](https://user-images.githubusercontent.com/1244398/203798412-fef75263-46c2-4484-b850-02d9e68a94bf.gif)
 
